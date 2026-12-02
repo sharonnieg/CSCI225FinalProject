@@ -43,3 +43,13 @@
 8. Bug report and email instructor about progress
 
 9. Get CSS working for all recipes. (currently works for breakfast but not lunch?)
+
+COLOR IDEAS 
+/* :root {
+    --color-bg-body: #F08080;
+    --color-frame: #F5276C;
+    --color-font: hsl(0, 0%, 5%);
+    --color-link: hsl(140, 59%, 70%);
+    --color-header: #FFDAB9;
+    --img-background: url(../img/checkeredGreen.jpg);
+    */
