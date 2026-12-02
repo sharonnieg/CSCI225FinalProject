@@ -1,34 +1,448 @@
 
-</html><!DOCTYPE html>
-<html>
-<!-- -->
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> EZ Recipes </title>
+
+    <title>E-Z Recipes</title>
+
     <link rel="stylesheet" href="css/home.css">
 </head>
 
-<!-- HEADER W/ NAV -->
-<header>
-    <strong> EZ Recipes </strong>
-    <nav>
-        <a href="#about"> ABOUT US </a>
-        <a href="#breakfast"> BREAKFAST </a>
-        <a href="#lunch"> LUNCH </a>
-        <a href="#dinner"> DINNER </a>
-        <a href="#signin"> SIGN IN </a>
-        <a href="#feedback"> FEEDBACK </a>
-    </nav>
-</header>
+<body>
 
-<!-- BODY -->
-<body> 
-    
-    <!-- ABOUT US-->
+    <!-- HEADER AND NAVIGATION -->
 
-    <!-- GALLERY -->
+    <header class="site-header">
 
-    <!-- TOP RANKED DISHES -->
+        <a href="index.html" class="logo">E-Z Recipes</a>
+
+        <nav>
+            <a href="about us.html">About Us</a>
+            <a href="#breakfast">BREAKFAST</a>
+            <a href="#lunch">LUNCH</a>
+            <a href="#dinner">DINNER</a>
+            <a href="#signin">SIGN IN</a>
+            <a href="#feedback">FEEDBACK</a>
+        </nav>
+
+    </header>
+
+
+    <!-- WELCOME SECTION -->
+
+    <section class="welcome">
+
+        <p class="eyebrow">WELCOME TO E-Z RECIPES</p>
+
+        <h1>Good Food Made Easy</h1>
+
+        <p>
+            Discover delicious and affordable meals for every day.
+            Whether you are looking for breakfast, lunch, or dinner,
+            E-Z Recipes makes finding your next meal simple!
+        </p>
+
+        <a href="#breakfast" class="welcome-link">Explore Recipes</a>
+
+    </section>
+
+
+    <!-- ABOUT US SECTION -->
+
+    <section class="simple-section" id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            E-Z Recipes was created to make finding and preparing
+            meals easier. Our goal is to share delicious recipes
+            that are simple, affordable, and enjoyable.
+        </p>
+
+    </section>
+
+
+    <!-- INGREDIENT SEARCH SECTION -->
+
+    <section class="search-section" id="search">
+
+        <div class="section-heading">
+
+            <h2>Search by Ingredients</h2>
+
+            <p>
+                Find recipes using ingredients you already have!
+            </p>
+
+        </div>
+
+        <!-- Ingredient search functionality will be added by partner.
+
+        <div class="search-bar">
+
+            <input type="text" placeholder="Enter an ingredient">
+
+            <button type="button">Search</button>
+
+        </div>
+
+        -->
+
+    </section>
+
+
+    <!-- AUTOMATIC IMAGE GALLERY -->
+
+    <section class="gallery-section">
+
+        <div class="section-heading">
+
+            <h2>Fresh Ideas for Every Meal</h2>
+
+            <p>Get inspired by some of our favorite dishes!</p>
+
+        </div>
+
+        <div class="gallery-window">
+
+            <div class="gallery-track">
+
+                <!-- BREAKFAST IMAGES -->
+
+                <img src="breakfast/img/avocado%20toast.jpeg"
+                    alt="Avocado Toast">
+
+                <img src="breakfast/img/pancakes.jpeg"
+                    alt="Blueberry Pancakes">
+
+
+                <!-- LUNCH IMAGES -->
+
+                <img src="lunch/img/alfredo.jpeg"
+                    alt="Chicken Alfredo">
+
+                <img src="lunch/img/sushi.jpeg"
+                    alt="Sushi Rolls">
+
+
+                <!-- DINNER IMAGES -->
+
+                <img src="dinner/img/shrimp%20and%20grits.webp"
+                    alt="Garlic Butter Shrimp over Grits">
+
+                <img src="dinner/img/stuffed%20shells.jpg"
+                    alt="Spinach and Ricotta Stuffed Shells">
+
+
+                <!-- REPEATED IMAGES FOR CONTINUOUS ANIMATION -->
+
+                <img src="breakfast/img/avocado%20toast.jpeg"
+                    alt="" aria-hidden="true">
+
+                <img src="breakfast/img/pancakes.jpeg"
+                    alt="" aria-hidden="true">
+
+
+                <img src="lunch/img/alfredo.jpeg"
+                    alt="" aria-hidden="true">
+
+                <img src="lunch/img/sushi.jpeg"
+                    alt="" aria-hidden="true">
+
+
+                <img src="dinner/img/shrimp%20and%20grits.webp"
+                    alt="" aria-hidden="true">
+
+                <img src="dinner/img/stuffed%20shells.jpg"
+                    alt="" aria-hidden="true">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MOST-FAVORITE RECIPES SECTION -->
+
+    <section class="favorites-section">
+
+        <div class="section-heading">
+
+            <h2>Most-Favorite Recipes</h2>
+
+            <p>See which recipes are favorites among our visitors!</p>
+
+        </div>
+
+        <div class="table-wrap">
+
+            <table>
+
+                <tr>
+                    <th>Rank</th>
+                    <th>Recipe</th>
+                    <th>Category</th>
+                    <th>Rating</th>
+                </tr>
+
+                <!-- Firebase ratings and recipe rankings
+                     will be added by partner. -->
+
+                <tr>
+                    <td>1</td>
+                    <td>Coming Soon</td>
+                    <td>Coming Soon</td>
+                    <td>Not Rated</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Coming Soon</td>
+                    <td>Coming Soon</td>
+                    <td>Not Rated</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Coming Soon</td>
+                    <td>Coming Soon</td>
+                    <td>Not Rated</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- BREAKFAST RECIPES -->
+
+    <section class="recipe-categories" id="breakfast">
+
+        <div class="section-heading">
+
+            <h2>Breakfast Recipes</h2>
+
+            <p>Start your day with something delicious!</p>
+
+        </div>
+
+        <div class="category-section">
+
+            <div class="recipe-link">
+                <a href="breakfast/html/avocado-toast.html">
+                    Avocado Toast
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="breakfast/html/blueberry-pancakes.html">
+                    Blueberry Pancakes
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="breakfast/html/breakfast-burrito.html">
+                    Breakfast Burrito
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="breakfast/html/cinnamon-rolls.html">
+                    Cinnamon Rolls
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="breakfast/html/eggs-benedict.html">
+                    Eggs Benedict
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="breakfast/html/french-toast.html">
+                    French Toast
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="breakfast/html/strawberry-yogurt-parfait.html">
+                    Strawberry Yogurt Parfait
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LUNCH RECIPES -->
+
+    <section class="recipe-categories" id="lunch">
+
+        <div class="section-heading">
+
+            <h2>Lunch Recipes</h2>
+
+            <p>Easy and satisfying meals for your afternoon!</p>
+
+        </div>
+
+        <div class="category-section">
+
+            <div class="recipe-link">
+                <a href="lunch/html/chicken-alfredo.html">
+                    Chicken Alfredo
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="lunch/html/beef-tacos.html">
+                    Beef Tacos
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="lunch/html/chicken-caesar-salad.html">
+                    Chicken Caesar Salad
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="lunch/html/chicken-pot-pie.html">
+                    Chicken Pot Pie
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="lunch/html/grilled-cheese.html">
+                    Grilled Cheese
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="lunch/html/turkey-club-sandwich.html">
+                    Turkey Club Sandwich
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="lunch/html/sushi-rolls.html">
+                    Sushi Rolls
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DINNER RECIPES -->
+
+    <section class="recipe-categories" id="dinner">
+
+        <div class="section-heading">
+
+            <h2>Dinner Recipes</h2>
+
+            <p>End your day with a delicious homemade meal!</p>
+
+        </div>
+
+        <div class="category-section">
+
+            <div class="recipe-link">
+                <a href="dinner/html/chicken-and-rice.html">
+                    Chicken and Rice
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="dinner/html/chicken-quesadillas.html">
+                    Chicken Quesadillas
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="dinner/html/classic-spaghetti.html">
+                    Classic Spaghetti
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="dinner/html/garlic-butter-shrimp-over-grits.html">
+                    Garlic Butter Shrimp over Grits
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="dinner/html/homemade-beef-chili.html">
+                    Homemade Beef Chili
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="dinner/html/spinach-and-ricotta-stuffed-shells.html">
+                    Spinach and Ricotta Stuffed Shells
+                </a>
+            </div>
+
+            <div class="recipe-link">
+                <a href="dinner/html/stuffed-bell-peppers.html">
+                    Stuffed Bell Peppers
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SIGN IN SECTION -->
+
+    <section class="simple-section" id="signin">
+
+        <h2>Sign In</h2>
+
+        <p>
+            Sign in to share your ratings and favorite recipes!
+        </p>
+
+        <!-- Google sign-in and Firebase authentication
+             will be added by partner. -->
+
+    </section>
+
+
+    <!-- FEEDBACK SECTION -->
+
+    <section class="simple-section" id="feedback">
+
+        <h2>Feedback</h2>
+
+        <p>
+            We would love to hear your thoughts about E-Z Recipes!
+        </p>
+
+        <!-- Feedback form and submission functionality
+             will be added by partner. -->
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>&copy; 2026 E-Z Recipes. All Rights Reserved.</p>
+
+    </footer>
 
 </body>
+
+</html>
