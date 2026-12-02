@@ -14,3 +14,32 @@
     a link to an image gallery that the user clicks through but can still be used as 
     a reference.
     https://www.w3schools.com/howto/howto_js_slideshow_gallery.asp
+
+12 / 2 / 2026
+1. Dinner Recipe Ideas: 
+    - Teriyaki Meatballs and Rice 
+    - Baked Chicken, Green Beans, and Potatoes
+    - Chicken and Rice Soup
+    - Chili
+    - Shrimp Fried Rice
+    - Garlic Butter Shrimp and Zucchini
+    - Cajun Sausage Pasta
+    - Garlic Butter Pasta
+
+2. Database has been created;
+    Needs to be able to store user ratings and calculate average ratings
+    for each recipe. Also needs to display top ranking recipes. 
+
+3. Ratings / comment section have to be added to HTML files
+
+4. Scrolling image gallery needs to be added
+
+5. Finish lunch + dinner html
+
+6. Ingredient search / filtering
+
+7. Google sign-in support
+
+8. Bug report and email instructor about progress
+
+9. Get CSS working for all recipes. (currently works for breakfast but not lunch?)
