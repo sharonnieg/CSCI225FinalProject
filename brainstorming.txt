@@ -53,3 +53,17 @@ COLOR IDEAS
     --color-header: #FFDAB9;
     --img-background: url(../img/checkeredGreen.jpg);
     */
+
+Fit Images Inside of Image Box
+.image-box {
+  width: 400px;  /* Set container width */
+  height: 300px; /* Set container height */
+  border: 1px solid #ccc; /* Optional box boundaries */
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Scales the entire image to fit inside without cropping */
+}
+
