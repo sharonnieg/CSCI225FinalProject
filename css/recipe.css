@@ -1,3 +1,6 @@
+
+/* GENERAL PAGE STYLING */
+
 * {
     box-sizing: border-box;
 }
@@ -9,6 +12,8 @@ body {
     color: #333333;
     line-height: 1.6;
 }
+
+/* HEADER */
 
 header {
     background-color: #f6dce7;
@@ -22,22 +27,28 @@ header a {
     font-weight: bold;
 }
 
+/* MAIN RECIPE SECTION */
+
 main {
     max-width: 950px;
     margin: 30px auto;
     padding: 24px;
     background-color: white;
-    border-radius: 12px;
+    border-radius: 0;
 }
+
+/* RECIPE IMAGE */
 
 .recipe-image {
     display: block;
     width: 100%;
     max-height: 430px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 0;
     margin: 18px 0;
 }
+
+/* RECIPE INFORMATION */
 
 .recipe-info {
     display: flex;
@@ -53,13 +64,19 @@ main {
     margin: 0;
 }
 
+/* HEADINGS */
+
 h1, h2 {
     color: #8b4965;
 }
 
+/* INGREDIENTS AND INSTRUCTIONS */
+
 li {
     margin-bottom: 8px;
 }
+
+/* FOOTER */
 
 footer {
     text-align: center;
@@ -67,7 +84,10 @@ footer {
     color: #743d56;
 }
 
+/* MOBILE SCREEN SIZE */
+
 @media (max-width: 600px) {
+
     main {
         margin: 14px;
         padding: 16px;
@@ -76,4 +96,5 @@ footer {
     .recipe-image {
         max-height: 280px;
     }
+
 }

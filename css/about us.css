@@ -1,0 +1,139 @@
+
+/* E-Z RECIPES ABOUT US PAGE */
+
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #34332f;
+    background-color: #F2A488;
+    line-height: 1.7;
+}
+
+/* HEADER AND NAVIGATION */
+
+header {
+    padding: 20px 5%;
+    background-color: white;
+    text-align: center;
+    border-bottom: 1px solid #eee4dc;
+}
+
+header h1 {
+    color: #344d3c;
+    font-family: Georgia, serif;
+    margin: 5px 0 10px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 10px;
+    color: #4b5149;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #bd7180;
+}
+
+/* ABOUT PAGE CONTENT */
+
+.about-page {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px 30px;
+    background-color: #fffaf6;
+}
+
+/* MAIN HEADING */
+
+.about-intro {
+    margin-bottom: 35px;
+}
+
+.about-intro h1 {
+    color: #344d3c;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.about-intro p {
+    font-size: 18px;
+    color: #66545a;
+}
+
+/* ABOUT SECTIONS */
+
+.about-page section {
+    margin-bottom: 35px;
+}
+
+.about-page h2 {
+    color: #344d3c;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.about-page p {
+    margin-bottom: 15px;
+}
+
+/* CREATORS */
+
+.creator {
+    display: inline-block;
+    width: 45%;
+    padding-right: 20px;
+    vertical-align: top;
+}
+
+.creator h3 {
+    color: #b5533c;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 18px;
+    color: white;
+    background-color: #344d3c;
+    text-align: center;
+}
+
+/* MOBILE SCREEN SIZE */
+
+@media (max-width: 600px) {
+
+    .about-page {
+        padding: 30px 20px;
+    }
+
+    .about-intro h1 {
+        font-size: 30px;
+    }
+
+    .about-page h2 {
+        font-size: 23px;
+    }
+
+    .creator {
+        display: block;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+}
