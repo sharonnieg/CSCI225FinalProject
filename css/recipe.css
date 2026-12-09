@@ -50,14 +50,16 @@ main {
 
 /* RECIPE INFORMATION */
 
-.recipe-info {
+.recipe-info,
+.recipe-details {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     margin: 18px 0;
 }
 
-.recipe-info p {
+.recipe-info p,
+.recipe-details p {
     background-color: #fff0f5;
     padding: 10px 14px;
     border-radius: 8px;
