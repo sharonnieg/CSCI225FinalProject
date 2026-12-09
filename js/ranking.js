@@ -1,6 +1,6 @@
 // SDK Library
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
-import { getFirestore, collection, query, orderBy, limit, getDocs } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
+import { getFirestore, collection, doc, setDoc, query, orderBy, limit, getDocs } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
 
 // Firebase Configuration
 const firebaseConfig = {
@@ -28,7 +28,7 @@ async function getTopItems() {
 
     snapshot.forEach((doc) => {
         const data = doc.data();
-        console.log(`Item: ${doc.title}, Rating: ${data.rating}`);
+        console.log(`Item: ${data.title}, Rating: ${data.rating}`);
 
         const rElement = document.getElementById(`recipe${rank}`);
         const ratingElement = document.getElementById(`rating${rank}`);
