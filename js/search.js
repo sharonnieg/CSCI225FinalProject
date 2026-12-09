@@ -47,22 +47,26 @@ async function searchByIngredient() {
 
 // Display Results Function
 function displayResults(querySnapshot) {
-
-    // If no recipes found...
     if (querySnapshot.empty) {
         searchResults.textContent = 'No recipes found...';
         return;
     }
 
-    // Display found recipes
     querySnapshot.forEach((doc) => {
         const recipe = doc.id;
         const recipeData = doc.data();
+
         const recipeCard = document.createElement('div');
-        recipeCard.textContent = recipe;
+        const recipeLink = document.createElement('a');
+
+        recipeLink.textContent = recipe;
+        recipeLink.href = recipeData.url;
+
+        recipeCard.appendChild(recipeLink);
         searchResults.appendChild(recipeCard);
     });
 }
+
 
 // Event Listeners
 searchBtn.addEventListener('click', searchByIngredient);
