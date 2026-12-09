@@ -2,7 +2,6 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
 import { getAuth, GoogleAuthProvider, signInWithPopup } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
 
-
 // Configure Firebase
 const firebaseConfig = {
   apiKey: "AIzaSyAY_l84IukqOolEI9kJ4NDURD1aPm028xw",

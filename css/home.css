@@ -123,6 +123,23 @@ nav a:hover {
     margin: 10px auto;
 }
 
+.sign-in-btn {
+    display: inline-block;
+    width: 30%;
+    margin: 1%;
+    padding: 15px;
+    background-color: #b5533c;
+    border: 1px solid #eedbd8;
+    border-radius: 6px;
+    vertical-align: top;
+    font-family: Georgia, serif;
+}
+
+.sign-in-btn:hover {
+    background-color: #bd7180;
+    color: white;
+}
+
 
 /* INGREDIENT SEARCH SECTION */
 
@@ -141,6 +158,21 @@ nav a:hover {
     border: 1px solid #d9cfc7;
     border-radius: 4px;
     font-size: 15px;
+}
+
+.search-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #49634f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-btn:hover {
+    background-color: #344d3c;
 }
 
 
