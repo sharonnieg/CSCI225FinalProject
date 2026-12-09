@@ -22,6 +22,7 @@ const searchResults = document.getElementById('search-results');
 
 // Search Database by ingredient (keywords field in Firestore)
 async function searchByIngredient() {
+    // User Input
     const uInput = searchInput.value.trim();
     searchResults.innerHTML = '';
 
