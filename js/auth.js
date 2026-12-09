@@ -1,6 +1,6 @@
 // Sdk library
-import { initializeApp } from 'https://gstatic.com/firebasejs/12.5.0/firebase-app.js';
-import { getAuth, GoogleAuthProvider, signInWithPopup } from 'https://gstatic.com/firebasejs/12.5.0/firebase-auth.js';
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
+import { getAuth, GoogleAuthProvider, signInWithPopup } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
 
 
 // Configure Firebase

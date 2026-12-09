@@ -182,6 +182,8 @@
 
             <table>
 
+                <thead>
+
                 <tr>
                     <th>Rank</th>
                     <th>Recipe</th>
@@ -189,8 +191,9 @@
                     <th>Rating</th>
                 </tr>
 
-                <!-- Firebase ratings and recipe rankings
-                     will be added by partner. -->
+                </thead>
+
+                <tbody id="top-recipes-tbody">
 
                 <tr>
                     <td>1</td>
@@ -213,6 +216,8 @@
                     <td>Not Rated</td>
                 </tr>
 
+                </tbody>
+                
             </table>
 
         </div>
@@ -443,7 +448,8 @@
     </footer>
 
     <script type="module" src="js/auth.js"></script>
-
+    <script src="js/ranking.js"></script>
+    
 </body>
 
 </html>
