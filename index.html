@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -86,7 +85,7 @@
 
             <button type="button" id="search-button" class="search-btn"> Search </button>
 
-            <div id="search-results"></div>
+            <div id="search-results" class="search-results"></div>
 
         </div>
 
@@ -112,52 +111,40 @@
 
                 <!-- BREAKFAST IMAGES -->
 
-                <img src="breakfast/img/avocado%20toast.jpeg"
-                    alt="Avocado Toast">
+                <img src="breakfast/img/avocado%20toast.jpeg" alt="Avocado Toast">
 
-                <img src="breakfast/img/pancakes.jpeg"
-                    alt="Blueberry Pancakes">
+                <img src="breakfast/img/pancakes.jpeg" alt="Blueberry Pancakes">
 
 
                 <!-- LUNCH IMAGES -->
 
-                <img src="lunch/img/alfredo.jpeg"
-                    alt="Chicken Alfredo">
+                <img src="lunch/img/alfredo.jpeg" alt="Chicken Alfredo">
 
-                <img src="lunch/img/sushi.jpeg"
-                    alt="Sushi Rolls">
+                <img src="lunch/img/sushi.jpeg" alt="Sushi Rolls">
 
 
                 <!-- DINNER IMAGES -->
 
-                <img src="dinner/img/shrimp%20and%20grits.webp"
-                    alt="Garlic Butter Shrimp over Grits">
+                <img src="dinner/img/shrimp%20and%20grits.webp" alt="Garlic Butter Shrimp over Grits">
 
-                <img src="dinner/img/stuffed%20shells.jpg"
-                    alt="Spinach and Ricotta Stuffed Shells">
+                <img src="dinner/img/stuffed%20shells.jpg" alt="Spinach and Ricotta Stuffed Shells">
 
 
                 <!-- REPEATED IMAGES FOR CONTINUOUS ANIMATION -->
 
-                <img src="breakfast/img/avocado%20toast.jpeg"
-                    alt="" aria-hidden="true">
+                <img src="breakfast/img/avocado%20toast.jpeg" alt="" aria-hidden="true">
 
-                <img src="breakfast/img/pancakes.jpeg"
-                    alt="" aria-hidden="true">
+                <img src="breakfast/img/pancakes.jpeg" alt="" aria-hidden="true">
 
 
-                <img src="lunch/img/alfredo.jpeg"
-                    alt="" aria-hidden="true">
+                <img src="lunch/img/alfredo.jpeg" alt="" aria-hidden="true">
 
-                <img src="lunch/img/sushi.jpeg"
-                    alt="" aria-hidden="true">
+                <img src="lunch/img/sushi.jpeg" alt="" aria-hidden="true">
 
 
-                <img src="dinner/img/shrimp%20and%20grits.webp"
-                    alt="" aria-hidden="true">
+                <img src="dinner/img/shrimp%20and%20grits.webp" alt="" aria-hidden="true">
 
-                <img src="dinner/img/stuffed%20shells.jpg"
-                    alt="" aria-hidden="true">
+                <img src="dinner/img/stuffed%20shells.jpg" alt="" aria-hidden="true">
 
             </div>
 
@@ -184,40 +171,40 @@
 
                 <thead>
 
-                <tr>
-                    <th>Rank</th>
-                    <th>Recipe</th>
-                    <th>Category</th>
-                    <th>Rating</th>
-                </tr>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Recipe</th>
+                        <th>Category</th>
+                        <th>Rating</th>
+                    </tr>
 
                 </thead>
 
                 <tbody id="top-recipes-tbody">
 
-                <tr>
-                    <td>1</td>
-                    <td>Coming Soon</td>
-                    <td>Coming Soon</td>
-                    <td>Not Rated</td>
-                </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Coming Soon</td>
+                        <td>Coming Soon</td>
+                        <td>Not Rated</td>
+                    </tr>
 
-                <tr>
-                    <td>2</td>
-                    <td>Coming Soon</td>
-                    <td>Coming Soon</td>
-                    <td>Not Rated</td>
-                </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Coming Soon</td>
+                        <td>Coming Soon</td>
+                        <td>Not Rated</td>
+                    </tr>
 
-                <tr>
-                    <td>3</td>
-                    <td>Coming Soon</td>
-                    <td>Coming Soon</td>
-                    <td>Not Rated</td>
-                </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Coming Soon</td>
+                        <td>Coming Soon</td>
+                        <td>Not Rated</td>
+                    </tr>
 
                 </tbody>
-                
+
             </table>
 
         </div>
@@ -433,8 +420,22 @@
             We would love to hear your thoughts about E-Z Recipes!
         </p>
 
-        <!-- Feedback form and submission functionality
-             will be added by partner. -->
+        <form id="feedback-form">
+            <p>
+                <label for="user-name" class="feedback-label">Name:</label>
+                <input type="text" class="feedback-input" id="user-name" placeholder="Enter your name: " required />
+            </p>
+
+            <p>
+                <label for="comment" class="feedback-label">Feedback:</label>
+                <textarea id="comment" class="feedback-input" placeholder="Enter feedback:" rows="3" required></textarea>
+            </p>
+
+            <p>
+                <button type="submit" class="submit-btn">Submit Feedback</button>
+            </p>
+        </form>
+
 
     </section>
 

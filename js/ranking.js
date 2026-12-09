@@ -1,6 +1,6 @@
 // SDK Library
-import { initializeApp, getApps } from "https://gstatic.com";
-import { getFirestore, collection, query, orderBy, limit, getDocs } from "https://gstatic.com";
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
+import { getFirestore } from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
 
 // Firebase Configuration
 const firebaseConfig = {
@@ -13,6 +13,8 @@ const firebaseConfig = {
 };
 
 // Initialize Firebase
-const app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
+const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
+
+// Elements 
 

@@ -123,7 +123,7 @@ nav a:hover {
     margin: 10px auto;
 }
 
-.sign-in-btn {
+.sign-in-btn, .submit-btn {
     display: inline-block;
     width: 30%;
     margin: 1%;
@@ -135,7 +135,7 @@ nav a:hover {
     font-family: Georgia, serif;
 }
 
-.sign-in-btn:hover {
+.sign-in-btn:hover, .submit-btn:hover {
     background-color: #bd7180;
     color: white;
 }
@@ -279,7 +279,7 @@ th {
     padding-bottom: 8px;
 }
 
-.recipe-link {
+.recipe-link, .feedback-input, .search-results {
     display: inline-block;
     width: 30%;
     margin: 1%;
@@ -290,7 +290,7 @@ th {
     vertical-align: top;
 }
 
-.recipe-link a {
+.recipe-link a, .feedback-label {
     color: #465c49;
     font-weight: bold;
     text-decoration: none;
