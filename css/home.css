@@ -236,27 +236,14 @@ nav a:hover {
     background-color: white;
 }
 
-.table-wrap {
-    max-width: 850px;
-    margin: 0 auto;
-    overflow-x: auto;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: white;
-}
-
-th, td {
-    padding: 14px;
-    border-bottom: 1px solid #eadfd8;
-    text-align: left;
-}
-
-th {
-    color: #344d3c;
-    background-color: #F08080;
+ .display-ranking {
+  color: #344d3c;
+  background-color: #F08080;
+  padding: 15px;
+  border-radius: 6px;
+  list-style-type: decimal;
+  list-style-position: inside;
+  text-align: center;
 }
 
 
