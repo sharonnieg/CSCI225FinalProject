@@ -246,6 +246,41 @@ nav a:hover {
   text-align: center;
 }
 
+/* TOP-RANKED RECIPES TABLE */
+
+.table-wrap {
+    max-width: 850px;
+    margin: 0 auto;
+    overflow-x: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.favorites-section table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.favorites-section th {
+    padding: 16px;
+    color: #344d3c;
+    background-color: #F08080;
+    text-align: left;
+}
+
+.favorites-section td {
+    padding: 16px;
+    border-bottom: 1px solid #eadfd8;
+}
+
+.favorites-section tbody tr:nth-child(even) {
+    background-color: #faf5f3;
+}
+
+.favorites-section tbody tr:hover {
+    background-color: #f7e8e6;
+}
 
 /* RECIPE CATEGORIES */
 
